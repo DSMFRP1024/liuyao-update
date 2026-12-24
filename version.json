@@ -1,13 +1,13 @@
 {
-  "versionName": "0.5.8",
-  "versionCode": 26,
-  "apkFile": "liuyao_0.5.8.apk",
+  "versionName": "0.5.9",
+  "versionCode": 27,
+  "apkFile": "liuyao_0.5.9.apk",
   "size": 43885683,
-  "md5": "983b5919f5f00464206ca4df12eb4766",
+  "md5": "ad04704c9ff5900020c76bf0fd56989e",
   "downloadUrl": "https://share.fnnas.net/s/7450e390023c4d7595",
   "releaseDate": "2026-12-24",
   "releaseNotes": [
-    "授权与云端排盘服务切换为公网 HTTPS 地址（经 Cloudflare Tunnel 透出，https://liuyao.wdsite.eu.org），不再依赖内网 IP，外网也可正常激活与排盘"
+    "全应用只内置公网域名：授权服务与云端排盘使用 https://liuyao.wdsite.eu.org，版本检查使用 GitHub / jsDelivr，下载使用飞牛分享公网地址，安装包内不再出现任何内网 IP"
   ],
   "force": true
 }
