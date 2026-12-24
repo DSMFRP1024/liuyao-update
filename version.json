@@ -1,13 +1,15 @@
 {
-  "versionName": "0.5.9",
-  "versionCode": 27,
-  "apkFile": "liuyao_0.5.9.apk",
-  "size": 43885683,
-  "md5": "ad04704c9ff5900020c76bf0fd56989e",
+  "versionName": "0.6.0",
+  "versionCode": 28,
+  "apkFile": "liuyao_0.6.0.apk",
+  "size": 43670075,
+  "md5": "c9c69ba3aeb91dac54a98cabe6b3c732",
   "downloadUrl": "https://share.fnnas.net/s/7450e390023c4d7595",
   "releaseDate": "2026-12-24",
   "releaseNotes": [
-    "全应用只内置公网域名：授权服务与云端排盘使用 https://liuyao.wdsite.eu.org，版本检查使用 GitHub / jsDelivr，下载使用飞牛分享公网地址，安装包内不再出现任何内网 IP"
+    "品牌更名为「玄之易」：应用名称、图标、内置文案与分享落款全部更新",
+    "包名、类名与分享深链同步改为 xuanzhiyi（深链 xuanzhiyi://）；授权与云端排盘服务地址不变（https://liuyao.wdsite.eu.org）",
+    "因包名变更，本版本需重新安装；安装后重新激活即可（已绑定的授权码可联系管理员解绑旧设备）"
   ],
   "force": true
 }
