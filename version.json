@@ -1,15 +1,17 @@
 {
-  "versionName": "0.6.0",
-  "versionCode": 28,
-  "apkFile": "liuyao_0.6.0.apk",
+  "versionName": "0.6.1",
+  "versionCode": 29,
+  "apkFile": "liuyao_0.6.1.apk",
   "size": 43670075,
-  "md5": "c9c69ba3aeb91dac54a98cabe6b3c732",
+  "md5": "b3758fa26e3faa004f940c59524bea35",
   "downloadUrl": "https://share.fnnas.net/s/7450e390023c4d7595",
   "releaseDate": "2026-12-24",
   "releaseNotes": [
-    "品牌更名为「玄之易」：应用名称、图标、内置文案与分享落款全部更新",
-    "包名、类名与分享深链同步改为 xuanzhiyi（深链 xuanzhiyi://）；授权与云端排盘服务地址不变（https://liuyao.wdsite.eu.org）",
-    "因包名变更，本版本需重新安装；安装后重新激活即可（已绑定的授权码可联系管理员解绑旧设备）"
+    "【0.6.1 更新说明】",
+    "1. 激活页与授权管理页不再显示内部接口等敏感信息。",
+    "2. 授权校验、云端排盘失败时的提示文案改为更通用的服务提示，不再暴露内部服务细节。",
+    "3. 清理更新日志中涉及内部接口的历史描述。",
+    "4. 授权、排盘与检查更新等功能保持不变，直接覆盖安装即可。"
   ],
   "force": true
 }
