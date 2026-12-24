@@ -1,15 +1,14 @@
 {
-  "versionName": "0.5.7",
-  "versionCode": 25,
-  "apkFile": "liuyao_0.5.7.apk",
+  "versionName": "0.5.8",
+  "versionCode": 26,
+  "apkFile": "liuyao_0.5.8.apk",
   "size": 43885683,
-  "md5": "4325d9fec0718178778856cf57487ba4",
+  "md5": "983b5919f5f00464206ca4df12eb4766",
   "downloadUrl": "https://share.fnnas.net/s/7450e390023c4d7595",
-  "releaseDate": "2026-12-23",
+  "releaseDate": "2026-12-24",
   "releaseNotes": [
-    "首页改为强制版本更新：进入首页或从后台返回前台时自动探测版本信息，发现新版本即弹出不可关闭的强制更新弹窗（只有「立即下载」，返回键与点击外部均不关闭）",
-    "点「立即下载」打开飞牛分享【liuyao】下载安装新版本，未安装前返回首页仍会继续提示；装上新版本后不再弹出",
-    "关于页手动「检查更新」保留，版本信息标记为强制时同样不可关闭"
+    "授权与云端排盘服务切换为公网 HTTPS 地址（经 Cloudflare Tunnel 透出，https://liuyao.wdsite.eu.org），不再依赖内网 IP，外网也可正常激活与排盘",
+    "内网用户继续可用原有局域网地址访问服务"
   ],
   "force": true
 }
