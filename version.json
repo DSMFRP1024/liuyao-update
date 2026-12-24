@@ -7,8 +7,7 @@
   "downloadUrl": "https://share.fnnas.net/s/7450e390023c4d7595",
   "releaseDate": "2026-12-24",
   "releaseNotes": [
-    "授权与云端排盘服务切换为公网 HTTPS 地址（经 Cloudflare Tunnel 透出，https://liuyao.wdsite.eu.org），不再依赖内网 IP，外网也可正常激活与排盘",
-    "内网用户继续可用原有局域网地址访问服务"
+    "授权与云端排盘服务切换为公网 HTTPS 地址（经 Cloudflare Tunnel 透出，https://liuyao.wdsite.eu.org），不再依赖内网 IP，外网也可正常激活与排盘"
   ],
   "force": true
 }
